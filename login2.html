@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" type="text/css" href="login2.css"> 
+</head>
+<body>
+
+  
+    <header>
+        <div class="container-1">
+            <div class="logo">
+                <img src="logo_large.png" alt="Logo" />
+            </div>
+            <nav id="header-nav">
+                <ul id="header-items">
+                    <li><a href="index.html">Home</a></li>
+
+                   
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   
+    <div class="form-box">
+        <div class="button-box">
+            <div id="btn"></div>
+            <button type="button" class="toggle-btn">Sign Up</button>
+        </div>
+
+        
+        <form id="signup" class="input-group" method="post" action="signup.php" onsubmit="return validation()">
+            
+            <input type="text" placeholder="Name" class="input-field" id="fname" name="fname" required>
+            <span id="nameerror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="text" placeholder="Username" class="input-field" id="username" name="username" required>
+            <span id="usernameerror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="text" placeholder="Email ID" class="input-field" id="email" name="email" required>
+            <span id="emailerror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="text" placeholder="Date of Birth" class="input-field" id="dob" name="dob" required>
+            <span id="doberror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="text" placeholder="Phone Number" class="input-field" id="phno" name="phno" required>
+            <span id="phnoerror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="password" placeholder="Password" class="input-field" id="password" name="password" required>
+            <span id="passworderror" class="text-danger font-weight-bold"></span><br>
+
+            <input type="checkbox" class="checkbox" required> I agree to the Terms and Conditions<br>
+
+            <button type="submit" class="submit-btn" id="submit-btn">Sign Up</button>
+        </form>
+    </div>
+
+</body>
+</html>

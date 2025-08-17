@@ -1,0 +1,78 @@
+/* General Styles for the form container */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Form input field styles */
+.book-form .box {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+
+.book-form .box:focus {
+    outline: none;
+    border-color: #5f9ea0;
+    background-color: #fff;
+}
+
+/* Submit button styling */
+.book-form .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #586d6e;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.book-form .btn:hover {
+    background-color: #2c6265;
+}
+
+/* Small screen responsiveness */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .book-form .box {
+        font-size: 14px;
+    }
+
+    .book-form .btn {
+        font-size: 14px;
+    }
+}

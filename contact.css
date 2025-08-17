@@ -1,0 +1,128 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 60px;
+    line-height: 1.8;
+    background-image: linear-gradient(to bottom, #f5f5f5, #fff);
+    }
+    
+    
+    /* Styling for the header */
+    
+    
+    h2 {
+    color: #144057;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: none;
+    padding-bottom: 0;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+    }
+    
+    
+    /* Styling for the contact info container */
+    
+    
+    .contact-info {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    
+    
+    /* Styling for strong elements */
+    
+    
+    strong {
+    font-size: 22px;
+    color: #666;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    }
+    
+    
+    /* Styling for the contact details */
+    
+    
+    .contact-info p,
+    .contact-info a {
+    font-size: 20px;
+    color: #444;
+    margin: 10px 0;
+    transition: color 0.3s ease-in-out;
+    }
+    
+    
+    /* Styling for email and phone links */
+    
+    
+    a {
+    color: #2196f3;
+    text-decoration: none;
+    font-weight: 600;
+    }
+    
+    a:hover {
+    color: #1a237e;
+    text-decoration: underline;
+    }
+    
+    
+    /* Styling for the address */
+    
+    
+    address {
+    font-style: normal;
+    color: #777;
+    margin: 20px 0;
+    line-height: 1.9;
+    }
+    
+    
+    /* Styling for social media links */
+    
+    
+    .social-media a {
+    font-weight: bold;
+    font-size: 20px;
+    color: #e91e63;
+    margin-right: 20px;
+    }
+    
+    .social-media a:hover {
+    color: #c2185b;
+    }
+    
+    
+    /* Styling for working hours */
+    
+    
+    .working-hours {
+    margin-top: 40px;
+    background-color: #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    
+    /* Adding some space between sections */
+    
+    
+    .contact-info > *:not(:last-child) {
+    margin-bottom: 30px;
+    }
+    
+    

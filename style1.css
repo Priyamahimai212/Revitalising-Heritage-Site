@@ -1,0 +1,13 @@
+p{
+    padding: 10px;
+    margin: 10px;
+}
+h2 {
+    text-align: center;
+    color: darkred;
+    padding: 20px;
+    padding-bottom: 10px;
+}
+body{
+    background-color: beige;
+}
